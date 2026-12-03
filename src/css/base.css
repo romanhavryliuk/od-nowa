@@ -35,8 +35,8 @@
 
   --color-footer-arrow: #a6a997;
 
-  --font-main: Arial, Helvetica, sans-serif;
-  --font-accent: Georgia, serif;
+  --font-main: 'Archivo', Arial, Helvetica, sans-serif;
+  --font-accent: 'Fraunces', Georgia, serif;
 
   --transition-duration: 250ms;
   --transition-timing: cubic-bezier(0.4, 0, 0.2, 1);
@@ -47,9 +47,14 @@ html {
 }
 
 body {
-  font: 15px/1.6 var(--font-main);
+  font: 16px/1.6 var(--font-main);
   color: var(--color-ink);
   background-color: var(--color-paper);
+}
+
+/* Браузер сам уникає одного слова на останньому рядку абзацу */
+p {
+  text-wrap: pretty;
 }
 
 a,
@@ -132,7 +137,7 @@ summary {
 .section-label {
   display: block;
   margin-bottom: 18px;
-  font-size: 12px;
+  font-size: 13px;
   letter-spacing: 1.2px;
   color: var(--color-muted);
 }
@@ -140,7 +145,7 @@ summary {
 .section-title {
   font-weight: 750;
   line-height: 1.08;
-  letter-spacing: -2.7px;
+  letter-spacing: -0.035em;
 }
 
 .eyebrow {

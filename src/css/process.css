@@ -79,7 +79,7 @@
 }
 
 .process__step-text {
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.75;
   color: var(--color-process-text);
 }
@@ -152,7 +152,7 @@
   }
 
   .process__step-text {
-    font-size: 15px;
+    font-size: 16px;
   }
 
   .process__steps {

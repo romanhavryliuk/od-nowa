@@ -53,7 +53,7 @@
   font-size: clamp(44px, 13.8vw, 64px);
   font-weight: 800;
   line-height: 1.02;
-  letter-spacing: -3.5px;
+  letter-spacing: -0.045em;
 }
 
 .hero__title-line {
@@ -93,7 +93,7 @@
   align-items: center;
   gap: 8px;
   margin-top: 14px;
-  font-size: 13px;
+  font-size: 14px;
   color: var(--color-on-photo-muted);
 }
 
@@ -140,7 +140,7 @@
 .hero__tag-accent {
   display: block;
   font-size: 15px;
-  letter-spacing: -0.3px;
+  letter-spacing: -0.02em;
 }
 
 .benefits {
@@ -166,7 +166,7 @@
 
 .benefits__text {
   margin-left: 8px;
-  font-size: 13px;
+  font-size: 14px;
   color: var(--color-muted);
 }
 
@@ -198,7 +198,6 @@
 
   .hero__title {
     font-size: 76px;
-    letter-spacing: -4.5px;
   }
 
   .hero__button {
@@ -258,7 +257,6 @@
   .hero__title {
     margin: 28px 0;
     font-size: 100px;
-    letter-spacing: -5.8px;
   }
 
   .hero__text {

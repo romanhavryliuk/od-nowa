@@ -9,8 +9,8 @@
 }
 
 .footer__text {
-  max-width: 200px;
-  font-size: 13px;
+  max-width: 220px;
+  font-size: 14px;
   color: var(--color-muted);
 }
 
@@ -43,7 +43,8 @@
   font-size: clamp(52px, 15.5vw, 110px);
   font-weight: 900;
   line-height: 1.04;
-  letter-spacing: -0.085em;
+  letter-spacing: -0.05em;
+  word-spacing: 0.08em;
   white-space: nowrap;
 }
 
@@ -51,6 +52,7 @@
   margin-left: 0.2em;
   font-size: 0.7em;
   font-weight: 400;
+  letter-spacing: 0;
   vertical-align: 10%;
   color: var(--color-footer-arrow);
 }
@@ -60,7 +62,7 @@
   flex-direction: column;
   gap: 7px;
   padding: 17px 0 25px;
-  font-size: 12px;
+  font-size: 13px;
   color: var(--color-muted);
 }
 
@@ -82,7 +84,6 @@
 
   .footer__word {
     font-size: clamp(110px, 16vw, 235px);
-    letter-spacing: -0.09em;
   }
 
   .footer__bottom {
@@ -108,6 +109,6 @@
   }
 
   .footer__bottom {
-    font-size: 13px;
+    font-size: 14px;
   }
 }
