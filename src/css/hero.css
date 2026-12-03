@@ -97,6 +97,10 @@
   color: var(--color-on-photo-muted);
 }
 
+.hero__note + .hero__note {
+  margin-top: 6px;
+}
+
 .hero__note-icon {
   width: 15px;
   height: 15px;
